@@ -59,6 +59,11 @@ PROJECT_CONFIG = {
         "dataset_dir": "plasticbagDatabaseSegment",
     },
 
+    "standbase": {
+        "branch": "dataset/standbase",
+        "dataset_dir": "standbaseDatabaseSegment",
+    },
+
     "false_positive_carpet": {
         "branch": "dataset/false_positive_carpet",
         "dataset_dir": "FalsePositivesCarpetDatabase",
@@ -1125,6 +1130,26 @@ plasticbag：
 python git_dataset_commit.py \
     --project plasticbag \
     --batch date_20260915
+```
+
+person：
+
+```bash
+python 3.git_dataset_commit.py \
+    --project person \
+    --batch date_20261016
+    
+    
+```
+
+standbase：
+
+```bash
+python 3.git_dataset_commit.py \
+    --project standbase \
+    --batch date_20261030
+    
+    
 ```
 
 这样以后你的**模型项目批次处理程序**实际上只需要在最后调用：

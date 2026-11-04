@@ -8,16 +8,16 @@ from pathlib import Path
 # =========================
 
 SOURCE_IMAGES_DIR = Path(
-    "/home/chenkejing/Downloads/CrowdHuman/CrowdHuman_train03/Images"
+    "/data/database/Total_auto_augmentor_database/standbaseDatabaseAugmentor/date20261028_public/images"
 )
 
-TARGET_IMAGES_DIR = Path("/home/chenkejing/Downloads/CrowdHuman/images")
+TARGET_IMAGES_DIR = Path("/data/database/AITotal_SegmentDatabase/standbaseDatabaseSegment/date_20261030/images")
 
 SOURCE_LABELS_DIR = Path(
-    "/home/chenkejing/Downloads/CrowdHuman/CrowdHuman_train03/Images"
+    "/data/database/Total_auto_augmentor_database/standbaseDatabaseAugmentor/date20261028_public/labels"
 )
 
-TARGET_LABELS_DIR = Path("/home/chenkejing/Downloads/CrowdHuman/labels")
+TARGET_LABELS_DIR = Path("/data/database/AITotal_SegmentDatabase/standbaseDatabaseSegment/date_20261030/labels")
 
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
 

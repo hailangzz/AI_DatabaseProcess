@@ -188,9 +188,9 @@ if __name__ == "__main__":
     # 分割模型目录：用于加载Mask2Former模型权重和配置
     model_dir = "/home/chenkejing/Downloads/models/mask2former"
     # 输入图片目录：包含需要进行地面分割的图像文件
-    image_dir = "/data/database/Total_Flooring_Images/images"
+    image_dir = "/data/database/Total_Flooring_custom_Images/images"
     # 输出标签目录：生成的YOLOv8分割标签将保存在此目录下，每个图像对应一个同名的.txt文件
-    label_dir = "/data/database/Total_Flooring_Images/ground_mask_labels"
+    label_dir = "/data/database/Total_Flooring_custom_Images/ground_mask_labels"
 
     generator = Mask2FormerLabelGenerator(
         model_dir=model_dir,

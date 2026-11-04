@@ -565,26 +565,48 @@ if __name__ == "__main__":
     # carpet detection dataset
     # --------------------------------------------------------
 
+    # local_images_path = (
+    #     "/data/database/AITotal_SegmentDatabase/standbaseDatabaseSegment/date_20261030/images/train"
+    # )
+    #
+    # local_labels_path = (
+    #     "/data/database/AITotal_SegmentDatabase/standbaseDatabaseSegment/date_20261030/labels/train"
+    # )
+    #
+    # remote_images_path = (
+    #     "/home/robot-server/data/"
+    #     "AITotal_SegmentDatabase/"
+    #     "standbaseDatabaseAugmentor//"
+    #     "images/train"
+    # )
+    #
+    # remote_labels_path = (
+    #     "/home/robot-server/data/"
+    #     "AITotal_SegmentDatabase/"
+    #     "standbaseDatabaseAugmentor//"
+    #     "labels/train"
+    # )
+
     local_images_path = (
-        "/data/database/AITotal_SegmentDatabase/carpetDatabaseSegment/date_20260928/exist_target_dataset/images"
+        "/data/database/AITotal_SegmentDatabase/standbaseDatabaseSegment/date_20261030/images/val"
     )
 
     local_labels_path = (
-        "/data/database/AITotal_SegmentDatabase/carpetDatabaseSegment/date_20260928/exist_target_dataset/labels"
+        "/data/database/AITotal_SegmentDatabase/standbaseDatabaseSegment/date_20261030/labels/val"
     )
 
     remote_images_path = (
         "/home/robot-server/data/"
         "AITotal_SegmentDatabase/"
-        "carpetDatabaseSegment//"
-        "images/train"
+        "standbaseDatabaseAugmentor//"
+        "images/val"
     )
 
     remote_labels_path = (
         "/home/robot-server/data/"
         "AITotal_SegmentDatabase/"
-        "carpetDatabaseSegment//"
-        "labels/train"
+        "standbaseDatabaseAugmentor//"
+        "labels/val"
     )
 
     hostname = "172.16.50.229"

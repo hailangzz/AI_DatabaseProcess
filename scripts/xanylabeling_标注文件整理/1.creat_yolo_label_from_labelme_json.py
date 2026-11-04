@@ -377,7 +377,7 @@ def main():
 
 # OUTPUT_DIR = "/data/database/AITotal_Real_Customer_Database/Real_Wire_Customer_Database/date0519/WireSampleFolder"  # 输出目录
 # INPUT_DIR = os.path.join(OUTPUT_DIR, "images")
-OUTPUT_DIR = "/data/database/aws_origin_sample/sam3_person_train_dataset/filtered_dataset"  # 输出目录
+OUTPUT_DIR = "/data/database/standbaseDetection/public_real_camera_images__standbase_batch1"  # 输出目录
 INPUT_DIR = os.path.join(OUTPUT_DIR, "images")
 
 # 类别映射（根据你的实际类别修改）
@@ -387,12 +387,13 @@ CLASS_MAP = {
     # "carpet":0,
     # "wire":0
     # "plastic": 0
-    "person": 0
+    # "person": 0
+    "standbase": 0
 }
 
 # 轮廓简化容差，单位为原图像素
 # 设为 0 可关闭简化
-SIMPLIFY_EPSILON = 1.0
+SIMPLIFY_EPSILON = 0
 
 if __name__ == "__main__":
     main()

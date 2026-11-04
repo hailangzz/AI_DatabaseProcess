@@ -363,7 +363,13 @@ python baidu_image_crawler.py \
     
     --delay 1
     
-    
+
+python baidu_image_crawler.py \
+    --keyword "玻璃门" \
+    --output "/data/database/glassobstacleDetection/baidu_glassobstacle_images_3" \
+    --count 2000
+
+
 python baidu_image_crawler.py --keyword "地面塑料袋" --output "/data/datasets/plasticbag" --count 200
 
 python baidu_image_crawler.py --keyword "地面液体污渍" --output "/data/datasets/liquid" --count 200

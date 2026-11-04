@@ -14,5 +14,5 @@ def rename_files(directory, old_str, new_str):
 
 
 if __name__ == "__main__":
-    dir_path = "/data/database/Total_auto_augmentor_database/liquidDatabaseAugmentor/date0629/real_liquid/labels"
-    rename_files(dir_path, "public_", "real_")
+    dir_path = "/data/database/glassobstacleDetection/baidu_glassobstacle_images_2/images"
+    rename_files(dir_path, "落地", "floor")

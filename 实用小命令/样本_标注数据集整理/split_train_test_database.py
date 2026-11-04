@@ -2,16 +2,13 @@ import os
 import random
 import shutil
 
-import os
-import random
-import shutil
 
 def split_yolo_dataset(
-    image_dir,
-    label_dir,
-    output_dir,
-    test_ratio=0.2,
-    seed=42
+        image_dir,
+        label_dir,
+        output_dir,
+        test_ratio=0.1,
+        seed=42
 ):
     """
     将 YOLO 数据集随机划分出测试集（使用剪切）
@@ -77,13 +74,13 @@ def split_yolo_dataset(
 
 
 if __name__ == "__main__":
-    origin_dir = "/data/database/AITotal_ProjectDatabase/finetune_random_sample_datebase/random_hand_database"
-    image_dir = os.path.join(origin_dir, "images/train")
-    label_dir = os.path.join(origin_dir, "labels/train")
+    origin_dir = "/data/database/AITotal_SegmentDatabase/standbaseDatabaseSegment/date_20261030"
+    image_dir = os.path.join(origin_dir, "images")
+    label_dir = os.path.join(origin_dir, "labels")
 
     split_yolo_dataset(
         image_dir=image_dir,
         label_dir=label_dir,
         output_dir=origin_dir,
-        test_ratio=0.1 # 10%作为测试集
+        test_ratio=0.1  # 10%作为测试集
     )
