@@ -381,4 +381,10 @@ python 3.yolo_seg_to_xanylabeling_json.py \
     --classes /data/database/aws_origin_sample/sam3_person_train_dataset/filtered_dataset/classes.txt \
     --output /data/database/aws_origin_sample/sam3_person_train_dataset/filtered_dataset/json
 
+python 3.yolo_seg_to_xanylabeling_json.py \
+    --images /data/database/aws_origin_sample/sam3_glassobstacle_train_dataset/filtered_dataset/images \
+    --labels /data/database/aws_origin_sample/sam3_glassobstacle_train_dataset/filtered_dataset/labels \
+    --classes /data/database/aws_origin_sample/sam3_glassobstacle_train_dataset/filtered_dataset/classes.txt \
+    --output /data/database/aws_origin_sample/sam3_glassobstacle_train_dataset/filtered_dataset/json
+
 """

@@ -10,7 +10,7 @@ import time
 
 import cv2
 
-batch_images_names = r"real_camera_images_0616_liquid_batch1"
+batch_images_names = r"real_camera_images_0616_person_batch1"
 # ---------- 配置 ----------
 camera_index = 0  # 摄像头索引，一般主摄像头为 0
 save_dir = "./" + batch_images_names  # 保存路径

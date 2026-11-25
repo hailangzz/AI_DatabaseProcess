@@ -46,5 +46,5 @@ def count_yolo_classes(label_dir):
 
 
 if __name__ == "__main__":
-    label_dir = "/data/database/AITotal_ProjectDatabase/LiquadDetectProgrem/labels/train"  # 修改为你的labels路径
+    label_dir = "/data/database/AITotal_SegmentDatabase/glassobstacleDatabaseSegment/date_20260825/labels/train"  # 修改为你的labels路径
     count_yolo_classes(label_dir)

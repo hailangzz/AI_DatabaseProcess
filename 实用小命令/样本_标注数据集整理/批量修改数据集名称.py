@@ -15,4 +15,4 @@ def rename_files(directory, old_str, new_str):
 
 if __name__ == "__main__":
     dir_path = "/data/database/glassobstacleDetection/baidu_glassobstacle_images_2/images"
-    rename_files(dir_path, "落地", "floor")
+    rename_files(dir_path, "window_with_glass_public_2_", "玻璃窗_")

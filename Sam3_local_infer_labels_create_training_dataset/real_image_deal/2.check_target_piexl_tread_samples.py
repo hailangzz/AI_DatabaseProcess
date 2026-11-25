@@ -1157,7 +1157,7 @@ def main():
 # ------------------------------------------------------------
 
 IMAGES_DIR = Path(
-    "/data/database/aws_origin_sample/sam3_person_train_dataset/images"
+    "/data/database/aws_origin_sample/sam3_glassobstacle_train_dataset/images"
 )
 
 # ------------------------------------------------------------
@@ -1165,7 +1165,7 @@ IMAGES_DIR = Path(
 # ------------------------------------------------------------
 
 LABELS_DIR = Path(
-    "/data/database/aws_origin_sample/sam3_person_train_dataset/labels"
+    "/data/database/aws_origin_sample/sam3_glassobstacle_train_dataset/labels"
 )
 
 # ------------------------------------------------------------
@@ -1173,7 +1173,7 @@ LABELS_DIR = Path(
 # ------------------------------------------------------------
 
 OUTPUT_DIR = Path(
-    "/data/database/aws_origin_sample/sam3_person_train_dataset/filtered_dataset"
+    "/data/database/aws_origin_sample/sam3_glassobstacle_train_dataset/filtered_dataset"
 )
 
 # ============================================================

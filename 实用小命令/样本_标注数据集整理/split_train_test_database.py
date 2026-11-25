@@ -74,9 +74,9 @@ def split_yolo_dataset(
 
 
 if __name__ == "__main__":
-    origin_dir = "/data/database/AITotal_SegmentDatabase/standbaseDatabaseSegment/date_20261030"
-    image_dir = os.path.join(origin_dir, "images")
-    label_dir = os.path.join(origin_dir, "labels")
+    origin_dir = "/data/database/AITotal_SegmentDatabase/glassobstacleDatabaseSegment/date_20261120"
+    image_dir = os.path.join(origin_dir, "images/train")
+    label_dir = os.path.join(origin_dir, "labels/train")
 
     split_yolo_dataset(
         image_dir=image_dir,

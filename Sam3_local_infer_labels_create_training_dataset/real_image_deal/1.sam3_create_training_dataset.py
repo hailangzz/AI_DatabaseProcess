@@ -999,12 +999,20 @@ LABEL_OUTPUT_DIR = TOTAL_IMAGES_INFO.parent / "Sam3_auto_labels"
 # INFO_OUTPUT_FILE
 # ------------------------------------------------------------
 
+# TEXT_PROMPTS = [
+#     "person",
+#     "rug or carpet",
+#     "Cables or wires on the ground",
+#     "Plastic sheets or plastic bags on the ground",
+#     "Liquid stains on the ground",
+#     "window with glass",
+#     "door with glass",
+#
+# ]
+
 TEXT_PROMPTS = [
-    "person",
-    "rug or carpet",
-    "Cables or wires on the ground",
-    "Plastic sheets or plastic bags on the ground",
-    "Liquid stains on the ground",
+    "window with glass",
+    "door with glass",
 ]
 
 prompt_string = "_".join(TEXT_PROMPTS)
@@ -1023,7 +1031,9 @@ TARGET_PROMPTS = {
     # "Cables or wires on the ground",
     # "Plastic sheets or plastic bags on the ground",
     # "Liquid stains on the ground",
-    "person",
+    # "person",
+    "window with glass",
+    "door with glass",
 }
 
 # ============================================================
@@ -1032,14 +1042,14 @@ TARGET_PROMPTS = {
 
 TARGET_DATASET = Path(
     "/data/database/aws_origin_sample/"
-    "sam3_person_train_dataset"
+    "sam3_glassobstacle_train_dataset"
 )
 
 # ============================================================
 # 是否覆盖已经存在的文件
 # ============================================================
 
-OVERWRITE_EXISTING = False
+OVERWRITE_EXISTING = True
 
 # ============================================================
 # 是否允许复制同名文件

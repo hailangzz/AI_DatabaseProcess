@@ -227,6 +227,150 @@ def create_polygon(points):
 
 
 # ============================================================
+# 基于像素距离压缩 Polygon 边界点
+# ============================================================
+
+def compress_polygon_points_by_radius(
+        points,
+        image_width,
+        image_height,
+        min_distance_px,
+):
+    """
+    根据像素距离压缩 Polygon 边界点。
+
+    规则：
+    1. 将归一化坐标转换为原图像素坐标。
+    2. 选择距离点集中心较远的点作为遍历起点。
+    3. 沿 Polygon 边界遍历，只保留与上一个保留点
+       距离 >= min_distance_px 的点。
+    4. 检查 Polygon 首尾连接处，避免首尾点过于密集。
+    5. 如果压缩后不足 3 个点，则返回原始点。
+
+    注意：
+    这是基于相邻保留点距离的稀疏化，不是对所有点
+    两两计算距离，也不会改变点的边界顺序。
+    """
+
+    if min_distance_px <= 0 or len(points) <= 3:
+        return points
+
+    try:
+        # ====================================================
+        # 1. 转换为原图像素坐标
+        # ====================================================
+
+        pixel_points = np.array(
+            [
+                [
+                    x * image_width,
+                    y * image_height,
+                ]
+                for x, y in points
+            ],
+            dtype=np.float64,
+        )
+
+        # ====================================================
+        # 2. 选择遍历起点
+        # ====================================================
+
+        # 选择距离点集中心最远的点作为起点，
+        # 降低 Polygon 首尾连接位置对压缩结果的影响。
+
+        center = np.mean(
+            pixel_points,
+            axis=0,
+        )
+
+        distances_to_center = np.linalg.norm(
+            pixel_points - center,
+            axis=1,
+        )
+
+        start_index = int(
+            np.argmax(distances_to_center)
+        )
+
+        # 按照原始 Polygon 顺序循环排列
+        ordered_points = np.roll(
+            pixel_points,
+            -start_index,
+            axis=0,
+        )
+
+        # ====================================================
+        # 3. 根据最小像素距离进行压缩
+        # ====================================================
+
+        compressed_points = [
+            ordered_points[0]
+        ]
+
+        for current_point in ordered_points[1:]:
+
+            last_point = compressed_points[-1]
+
+            distance = np.linalg.norm(
+                current_point - last_point
+            )
+
+            if distance >= min_distance_px:
+                compressed_points.append(
+                    current_point
+                )
+
+        # ====================================================
+        # 4. 处理 Polygon 首尾连接位置
+        # ====================================================
+
+        # 最后一个保留点与第一个保留点也需要满足最小距离。
+        # 如果距离过近，优先删除最后一个点。
+
+        while len(compressed_points) > 3:
+
+            closing_distance = np.linalg.norm(
+                compressed_points[-1]
+                - compressed_points[0]
+            )
+
+            if closing_distance >= min_distance_px:
+                break
+
+            compressed_points.pop()
+
+        # ====================================================
+        # 5. 检查有效点数
+        # ====================================================
+
+        if len(compressed_points) < 3:
+            return points
+
+        # ====================================================
+        # 6. 转换回 YOLO 归一化坐标
+        # ====================================================
+
+        compressed_normalized_points = []
+
+        for x, y in compressed_points:
+            compressed_normalized_points.append(
+                (
+                    float(x / image_width),
+                    float(y / image_height),
+                )
+            )
+
+        return compressed_normalized_points
+
+    except Exception:
+        return points
+
+
+# ============================================================
+# Polygon 轮廓简化
+# ============================================================
+
+# ============================================================
 # Polygon 轮廓简化
 # ============================================================
 
@@ -236,17 +380,13 @@ def simplify_polygon_points(
         image_height,
 ):
     """
-    使用 OpenCV approxPolyDP 简化 Polygon。
+    Polygon 轮廓处理流程：
 
-    处理流程：
-
-    1. 将归一化坐标转换为原始图片像素坐标
-    2. 根据 Polygon 周长计算 epsilon
-    3. 使用 approxPolyDP 简化轮廓
-    4. 检查简化后的 Polygon 是否有效
-    5. 检查简化前后的面积变化
-    6. 如果简化不合理，保留原始轮廓
-    7. 将简化后的坐标重新归一化
+    1. 基于像素距离压缩过于密集的边界点
+    2. 使用 OpenCV approxPolyDP 进一步简化
+    3. 检查简化后的 Polygon 是否有效
+    4. 检查简化前后的面积变化
+    5. 如果简化不合理，保留原始轮廓
 
     返回：
         simplified_points
@@ -266,7 +406,25 @@ def simplify_polygon_points(
     try:
 
         # ====================================================
-        # 1. 转换成原始图片的像素坐标
+        # 1. 基于像素距离压缩边界点
+        # ====================================================
+
+        compressed_points = compress_polygon_points_by_radius(
+            points,
+            image_width,
+            image_height,
+            MARK_POINT_MIN_DISTANCE_PX,
+        )
+
+        if len(compressed_points) < 3:
+            return (
+                points,
+                original_point_count,
+                original_point_count,
+            )
+
+        # ====================================================
+        # 2. 转换成原始图片的像素坐标
         # ====================================================
 
         pixel_points = np.array(
@@ -275,13 +433,13 @@ def simplify_polygon_points(
                     x * image_width,
                     y * image_height,
                 ]
-                for x, y in points
+                for x, y in compressed_points
             ],
             dtype=np.float32,
         ).reshape(-1, 1, 2)
 
         # ====================================================
-        # 2. 计算轮廓周长
+        # 3. 计算轮廓周长
         # ====================================================
 
         perimeter = cv2.arcLength(
@@ -297,7 +455,7 @@ def simplify_polygon_points(
             )
 
         # ====================================================
-        # 3. 计算简化精度
+        # 4. 计算 approxPolyDP 简化精度
         # ====================================================
 
         epsilon = max(
@@ -306,7 +464,7 @@ def simplify_polygon_points(
         )
 
         # ====================================================
-        # 4. OpenCV 轮廓简化
+        # 5. OpenCV 轮廓简化
         # ====================================================
 
         approx = cv2.approxPolyDP(
@@ -321,7 +479,6 @@ def simplify_polygon_points(
             simplified_pixel_points
         )
 
-        # 至少需要三个点
         if simplified_point_count < 3:
             return (
                 points,
@@ -338,7 +495,7 @@ def simplify_polygon_points(
             )
 
         # ====================================================
-        # 5. 转换成 Shapely Polygon，检查有效性
+        # 6. 检查简化后的 Polygon 有效性
         # ====================================================
 
         simplified_polygon = Polygon(
@@ -356,12 +513,24 @@ def simplify_polygon_points(
                 original_point_count,
             )
 
+        original_pixel_points = np.array(
+            [
+                [
+                    x * image_width,
+                    y * image_height,
+                ]
+                for x, y in points
+            ],
+            dtype=np.float32,
+        )
+
         original_polygon = Polygon(
-            pixel_points.reshape(-1, 2)
+            original_pixel_points
         )
 
         if (
                 original_polygon.is_empty
+                or not original_polygon.is_valid
                 or original_polygon.area <= 0
         ):
             return (
@@ -371,7 +540,7 @@ def simplify_polygon_points(
             )
 
         # ====================================================
-        # 6. 检查简化前后的面积变化
+        # 7. 检查简化前后的面积变化
         # ====================================================
 
         area_difference_ratio = (
@@ -393,7 +562,7 @@ def simplify_polygon_points(
             )
 
         # ====================================================
-        # 7. 转换回 YOLO 归一化坐标
+        # 8. 转换回 YOLO 归一化坐标
         # ====================================================
 
         simplified_points = []
@@ -592,14 +761,31 @@ def nms_label(
             continue
 
         # ====================================================
-        # 新增：单条 MARK 边界点数量过滤
+        # 先进行像素半径压缩
         # ====================================================
 
-        if len(points) > MAX_MARK_POINTS:
+        compressed_points = compress_polygon_points_by_radius(
+            points,
+            image_width,
+            image_height,
+            MARK_POINT_MIN_DISTANCE_PX,
+        )
+
+        # ====================================================
+        # 再检查压缩后的点数
+        # ====================================================
+
+        if len(compressed_points) > MAX_MARK_POINTS:
             point_removed_count += 1
             continue
 
-        polygon = create_polygon(points)
+        # ====================================================
+        # 使用压缩后的轮廓创建 Polygon，参与 NMS
+        # ====================================================
+
+        polygon = create_polygon(
+            compressed_points
+        )
 
         if polygon is None:
             continue
@@ -1308,8 +1494,25 @@ MARK_CLASS_ID = 0
 MIN_WIDTH = 24
 MIN_HEIGHT = 24
 
+# ============================================================
+# Mark 边界点压缩参数
+# ============================================================
+
+# 相邻保留边界点之间的最小像素距离
+#
+# 小于该距离的点会被压缩
+#
+# 例如：
+# 2.0：轻度压缩
+# 3.0：适度压缩
+# 4.0：较明显压缩
+# 5.0：较强压缩
+
+MARK_POINT_MIN_DISTANCE_PX = 4.0
+
 # 单条 MARK 标注允许的最大边界点数
-# 超过该数量，直接删除该条 MARK 标注
+# 注意：这里限制的是经过半径压缩之后的点数
+
 MAX_MARK_POINTS = 200
 
 """

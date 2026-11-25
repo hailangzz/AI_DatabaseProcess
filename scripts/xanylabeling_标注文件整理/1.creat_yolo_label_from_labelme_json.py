@@ -38,14 +38,12 @@ def polygon_to_bbox(points):
 def simplify_polygon(points, epsilon=1.0):
     """
     使用 OpenCV approxPolyDP 简化多边形轮廓。
-
     参数：
         points:
             原始轮廓点，格式为 [[x1, y1], [x2, y2], ...]
         epsilon:
             轮廓简化容差，单位为原图像素。
             数值越大，简化程度越高。
-
     返回：
         简化后的轮廓点列表。
         如果输入无效或简化结果不合法，则返回原始轮廓。
@@ -147,12 +145,27 @@ def process_json(
     skipped_objects = 0
 
     for shape in data.get("shapes", []):
-        label = shape.get("label")
 
-        if label not in CLASS_MAP:
+        # 获取 JSON 中的原始类别名称
+        label = shape.get("label", "")
+
+        # 统一为字符串并去除首尾空格
+        label = str(label).strip()
+
+        # ===== 类别名称匹配 =====
+        # 循环检索 CLASS_MAP 中的所有类别名称
+        # 匹配成功后，获取对应的整数类别 ID
+        class_id = None
+
+        for class_name, class_index in CLASS_MAP.items():
+            if label == class_name:
+                class_id = int(class_index)
+                break
+
+        # 未匹配到 CLASS_MAP 中的类别，跳过
+        if class_id is None:
             continue
 
-        class_id = CLASS_MAP[label]
         points = shape.get("points", [])
 
         # 忽略无效的多边形
@@ -289,6 +302,7 @@ def main():
     print("-" * 60)
 
     for index, file in enumerate(json_files, start=1):
+
         json_path = os.path.join(
             INPUT_DIR,
             file
@@ -377,7 +391,7 @@ def main():
 
 # OUTPUT_DIR = "/data/database/AITotal_Real_Customer_Database/Real_Wire_Customer_Database/date0519/WireSampleFolder"  # 输出目录
 # INPUT_DIR = os.path.join(OUTPUT_DIR, "images")
-OUTPUT_DIR = "/data/database/standbaseDetection/public_real_camera_images__standbase_batch1"  # 输出目录
+OUTPUT_DIR = "/data/database/glassobstacleDetection/baidu_glassobstacle_images_1"  # 输出目录
 INPUT_DIR = os.path.join(OUTPUT_DIR, "images")
 
 # 类别映射（根据你的实际类别修改）
@@ -388,7 +402,11 @@ CLASS_MAP = {
     # "wire":0
     # "plastic": 0
     # "person": 0
-    "standbase": 0
+    # "standbase": 0
+    "glassobstacle": 0,
+    "door with glass": 0,
+    "window with glass": 0,
+    "glass": 0,
 }
 
 # 轮廓简化容差，单位为原图像素

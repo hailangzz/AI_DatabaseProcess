@@ -4,27 +4,19 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e4f3f5cd-f931-435c-aead-7b0856ad0c40" name="Changes" comment="新增：百度图片爬取程序">
-      <change afterPath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/public_image_deal/2.check_target_piexl_tread_samples.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/public_image_deal/3.yolo_seg_to_xanylabeling_json.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal/1.sam3_create_training_dataset.py" afterDir="false" />
+    <list default="true" id="e4f3f5cd-f931-435c-aead-7b0856ad0c40" name="Changes" comment="日常更创新">
+      <change afterPath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal/json_polygon_nms.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AWS_S3数据操作/3.git_dataset_commit.py" beforeDir="false" afterPath="$PROJECT_DIR$/AWS_S3数据操作/3.git_dataset_commit.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/1.sam3_create_training_dataset.py" beforeDir="false" afterPath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/public_image_deal/1.sam3_create_training_dataset.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/2.check_target_piexl_tread_samples.py" beforeDir="false" afterPath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal/2.check_target_piexl_tread_samples.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/3.yolo_seg_to_xanylabeling_json.py" beforeDir="false" afterPath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal/3.yolo_seg_to_xanylabeling_json.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/public_image_deal/2.check_target_piexl_tread_samples.py" beforeDir="false" afterPath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/public_image_deal/2.check_target_piexl_tread_samples.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal/1.sam3_create_training_dataset.py" beforeDir="false" afterPath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal/1.sam3_create_training_dataset.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal/2.check_target_piexl_tread_samples.py" beforeDir="false" afterPath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal/2.check_target_piexl_tread_samples.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal/3.yolo_seg_to_xanylabeling_json.py" beforeDir="false" afterPath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal/3.yolo_seg_to_xanylabeling_json.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/get_carpet_real_videos/get_camare_image.py" beforeDir="false" afterPath="$PROJECT_DIR$/get_carpet_real_videos/get_camare_image.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/scripts/xanylabeling_标注文件整理/1.creat_yolo_label_from_labelme_json.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/xanylabeling_标注文件整理/1.creat_yolo_label_from_labelme_json.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/样本_标注数据集整理/get_local_file_sample_numbers.py" beforeDir="false" afterPath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/get_local_file_sample_numbers.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/样本_标注数据集整理/split_train_test_database.py" beforeDir="false" afterPath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/split_train_test_database.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/样本_标注数据集整理/从训练集中随机抽取指定数量样本集供finetune使用.py" beforeDir="false" afterPath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/从训练集中随机抽取指定数量样本集供finetune使用.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/样本_标注数据集整理/删除标签文件中特定标注记录.py" beforeDir="false" afterPath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/删除标签文件中特定标注记录.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/样本_标注数据集整理/批量修改数据集名称.py" beforeDir="false" afterPath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/批量修改数据集名称.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/样本_标注数据集整理/统一图像_标注文件_删除未对齐图片或标注.py" beforeDir="false" afterPath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/统一图像_标注文件_删除未对齐图片或标注.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/样本_标注数据集整理/统计样本集类别种类数量信息.py" beforeDir="false" afterPath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/统计样本集类别种类数量信息.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/实用小命令/resized_images/resize_images.py" beforeDir="false" afterPath="$PROJECT_DIR$/实用小命令/resized_images/resize_images.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/实用小命令/图片样本爬取下载程序/baidu_image_crawler.py" beforeDir="false" afterPath="$PROJECT_DIR$/实用小命令/图片样本爬取下载程序/baidu_image_crawler.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/实用小命令/拷贝_删除样本图片到指定文件夹/copy_file_to_des_direct_skip_repeat_file.py" beforeDir="false" afterPath="$PROJECT_DIR$/实用小命令/拷贝_删除样本图片到指定文件夹/copy_file_to_des_direct_skip_repeat_file.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/数据仿真生成/地面分割模型应用/绘制地面分割图像demo/batch_create_mask_to_yolov8_seg_labels.py" beforeDir="false" afterPath="$PROJECT_DIR$/数据仿真生成/地面分割模型应用/绘制地面分割图像demo/batch_create_mask_to_yolov8_seg_labels.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/split_train_test_database.py" beforeDir="false" afterPath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/split_train_test_database.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/批量修改数据集名称.py" beforeDir="false" afterPath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/批量修改数据集名称.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/统计样本集类别种类数量信息.py" beforeDir="false" afterPath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/统计样本集类别种类数量信息.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/本地与GPU训练服务器样本传输/check_local_and_origin_GPU_repet_sample_info.py" beforeDir="false" afterPath="$PROJECT_DIR$/本地与GPU训练服务器样本传输/check_local_and_origin_GPU_repet_sample_info.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/本地与GPU训练服务器样本传输/push_local_sample_to_GPU_training.py" beforeDir="false" afterPath="$PROJECT_DIR$/本地与GPU训练服务器样本传输/push_local_sample_to_GPU_training.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -92,12 +84,14 @@
     "Python.1.read_coco_label_info (1).executor": "Run",
     "Python.1.read_coco_label_info.executor": "Run",
     "Python.1.read_coco_label_info_bk-ok.executor": "Run",
+    "Python.1.sam3_create_training_dataset.executor": "Run",
     "Python.1.整理基于位置的预测图像整理.executor": "Run",
     "Python.1.生成mask线框标注数据文件.executor": "Run",
     "Python.1.生成地毯mask线框标注数据文件.executor": "Run",
     "Python.2.1.copy_database_to_augmentor.executor": "Run",
     "Python.2.augment_target_images_rgba.executor": "Run",
     "Python.2.check_single_image_lable.executor": "Run",
+    "Python.2.check_target_piexl_tread_samples (1).executor": "Run",
     "Python.2.check_target_piexl_tread_samples.executor": "Run",
     "Python.2.delete_unuseful_samples_images.executor": "Run",
     "Python.2.extract_hard_case_info.executor": "Run",
@@ -155,6 +149,7 @@
     "Python.blender_yolo_generate_full.executor": "Run",
     "Python.check_GPU_servers_is_exist_file.executor": "Run",
     "Python.check_local_and_origin_GPU_repet_sample_info.executor": "Run",
+    "Python.check_origin_and_origin_GPU_repet_sample_info.executor": "Run",
     "Python.check_single_image_lable.executor": "Run",
     "Python.coco2017样本集整理程序.executor": "Run",
     "Python.combin_more_images.executor": "Run",
@@ -165,6 +160,7 @@
     "Python.copy_images_to_des_filte.executor": "Run",
     "Python.copy_images_to_des_folder (1).executor": "Run",
     "Python.copy_images_to_des_folder.executor": "Run",
+    "Python.copy_origin_and_origin_GPU_Missing_sample.executor": "Run",
     "Python.copy_paste.executor": "Run",
     "Python.copy_train_database_to_project_databse.executor": "Run",
     "Python.create_batch_mask_to_yolov8_seg_labels.executor": "Run",
@@ -195,6 +191,7 @@
     "Python.hand_seglabel_to_detectlabel.executor": "Run",
     "Python.health_timer.executor": "Run",
     "Python.image_checker.executor": "Run",
+    "Python.json_polygon_nms.executor": "Run",
     "Python.kaggle_download_database.executor": "Run",
     "Python.liquid_augmentor.executor": "Run",
     "Python.main (1).executor": "Run",
@@ -210,6 +207,7 @@
     "Python.plot_mark_point_to_images.executor": "Run",
     "Python.push_local_sample_to_GPU_training.executor": "Run",
     "Python.python_convex_hull.executor": "Run",
+    "Python.random_move_files.executor": "Run",
     "Python.read_all_database_labels_classid_info.executor": "Run",
     "Python.read_coco_label_info.executor": "Run",
     "Python.render_floor.executor": "Run",
@@ -250,6 +248,7 @@
     "Python.检测标注文件是否有空洞.executor": "Run",
     "Python.筛选mark目标图像.executor": "Run",
     "Python.统一图像_标注文件_删除未对齐图片或标注.executor": "Run",
+    "Python.统计样本集类别种类数量信息.executor": "Run",
     "Python.获取图片数量.executor": "Run",
     "Python.获取特定文件名文件数量.executor": "Run",
     "Python.训练集清洗.executor": "Run",
@@ -257,18 +256,18 @@
     "Python.随机拷贝指定数量的图像到指定目录.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "main",
-    "last_opened_file_path": "/home/chenkejing/PycharmProjects/AI_DatabaseProcess/Sam3_local_infer_labels_create_training_dataset",
+    "last_opened_file_path": "/home/chenkejing/PycharmProjects/AI_DatabaseProcess/scripts/segmentationJob",
     "settings.editor.selected.configurable": "preferences.pluginManager",
     "two.files.diff.last.used.file": "/home/chenkejing/PycharmProjects/AI_DatabaseProcess/DatabaseAnalysis/Fast_target_image_detection_effect.py"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
-      <recent name="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset" />
       <recent name="$PROJECT_DIR$/scripts/segmentationJob" />
+      <recent name="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal" />
+      <recent name="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset" />
       <recent name="$PROJECT_DIR$/数据仿真生成/SegmentSampleAugmentor" />
       <recent name="$PROJECT_DIR$/实用小命令/本地与GPU训练服务器样本传输" />
-      <recent name="$PROJECT_DIR$/scripts/样本_标注数据集整理" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal" />
@@ -278,8 +277,8 @@
       <recent name="$PROJECT_DIR$/实用小命令/本地与GPU训练服务器样本传输/GPU服务器上快速上传_下载数据至数据共享服务空间_" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.2.check_target_piexl_tread_samples">
-    <configuration name="批量修改数据集名称" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Python.check_local_and_origin_GPU_repet_sample_info">
+    <configuration name="4.copy_train_database_to_project_databse" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="AI_DatabaseProcess" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -288,11 +287,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/实用小命令/样本_标注数据集整理" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/scripts/segmentationJob/glassobstacleSegmentProgram" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/批量修改数据集名称.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/segmentationJob/glassobstacleSegmentProgram/4.copy_train_database_to_project_databse.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -301,7 +300,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="2.check_target_piexl_tread_samples" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="check_local_and_origin_GPU_repet_sample_info" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="AI_DatabaseProcess" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -310,11 +309,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/public_image_deal" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/本地与GPU训练服务器样本传输" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/public_image_deal/2.check_target_piexl_tread_samples.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/本地与GPU训练服务器样本传输/check_local_and_origin_GPU_repet_sample_info.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -323,7 +322,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="AnnotationBoxAnalysis_detect_and_mark" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="check_origin_and_origin_GPU_repet_sample_info" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="AI_DatabaseProcess" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -332,11 +331,33 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/DatabaseAnalysis" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/本地与GPU训练服务器样本传输" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/DatabaseAnalysis/AnnotationBoxAnalysis_detect_and_mark.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/本地与GPU训练服务器样本传输/check_origin_and_origin_GPU_repet_sample_info.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="copy_origin_and_origin_GPU_Missing_sample" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="AI_DatabaseProcess" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/本地与GPU训练服务器样本传输" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/本地与GPU训练服务器样本传输/copy_origin_and_origin_GPU_Missing_sample.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -367,35 +388,13 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="split_train_test_database" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="AI_DatabaseProcess" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/scripts/样本_标注数据集整理" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/样本_标注数据集整理/split_train_test_database.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.2.check_target_piexl_tread_samples" />
-        <item itemvalue="Python.AnnotationBoxAnalysis_detect_and_mark" />
-        <item itemvalue="Python.批量修改数据集名称" />
+        <item itemvalue="Python.check_local_and_origin_GPU_repet_sample_info" />
+        <item itemvalue="Python.check_origin_and_origin_GPU_repet_sample_info" />
+        <item itemvalue="Python.copy_origin_and_origin_GPU_Missing_sample" />
         <item itemvalue="Python.push_local_sample_to_GPU_training" />
-        <item itemvalue="Python.split_train_test_database" />
+        <item itemvalue="Python.4.copy_train_database_to_project_databse" />
       </list>
     </recent_temporary>
   </component>
@@ -414,14 +413,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1763019682367</updated>
-    </task>
-    <task id="LOCAL-00075" summary="日常提交">
-      <option name="closed" value="true" />
-      <created>1782957791836</created>
-      <option name="number" value="00075" />
-      <option name="presentableId" value="LOCAL-00075" />
-      <option name="project" value="LOCAL" />
-      <updated>1782957791836</updated>
     </task>
     <task id="LOCAL-00076" summary="新增远程数据库，图像、标注文件整理。删除图像、标注不对齐的情况。">
       <option name="closed" value="true" />
@@ -807,7 +798,15 @@
       <option name="project" value="LOCAL" />
       <updated>1792400702665</updated>
     </task>
-    <option name="localTasksCounter" value="124" />
+    <task id="LOCAL-00124" summary="日常更创新">
+      <option name="closed" value="true" />
+      <created>1793785607412</created>
+      <option name="number" value="00124" />
+      <option name="presentableId" value="LOCAL-00124" />
+      <option name="project" value="LOCAL" />
+      <updated>1793785607412</updated>
+    </task>
+    <option name="localTasksCounter" value="125" />
     <servers />
   </component>
   <component name="Vcs.Log.History.Properties">
@@ -864,7 +863,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="新增现场视频采集脚本说明，且将real carmare collect脚本中文字符串改为英文，防止乱码" />
     <MESSAGE value="新增标注效果见检查软件中，空格键打开、关闭原图功能" />
     <MESSAGE value="新增：文件自动重命名程序" />
     <MESSAGE value="新增：新增本地与aws端数据同步功能（涉及多线程加速）" />
@@ -889,7 +887,8 @@
     <MESSAGE value="新增：筛选Sam3本地推理后，创建的选定类别训练集。使用目标像素值进行样本筛选" />
     <MESSAGE value="日常提交" />
     <MESSAGE value="新增：百度图片爬取程序" />
-    <option name="LAST_COMMIT_MESSAGE" value="新增：百度图片爬取程序" />
+    <MESSAGE value="日常更创新" />
+    <option name="LAST_COMMIT_MESSAGE" value="日常更创新" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
