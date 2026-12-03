@@ -199,17 +199,23 @@ def sync_to_s3():
 # ============================================================
 # 配置
 # ============================================================
-
-
-# 注意：
-# 指向 carpet_detect 目录
-LOCAL_DIR = (
-    "/home/robot/share/AI_Program/CarpetSegmentProject/spatial_location_val_images/carpet_detect"
-)
-
+# aws桶名称
 S3_BUCKET = "robot-ai-platform"
 
-S3_PREFIX = "datasets/" "carpet_detection/" "source/images"
+# # 注意：
+# # 指向 carpet_detect 目录
+# LOCAL_DIR = (
+#     "/home/robot/share/AI_Program/CarpetSegmentProject/spatial_location_val_images/carpet_detect"
+# )
+#
+# S3_PREFIX = "datasets/" "carpet_detection/" "source/images"
+
+# 指向 wire_detect 目录
+LOCAL_DIR = (
+    "/home/robot/share/AI_Program/WireSegmentProject/spatial_location_val_images/wire_detect"
+)
+
+S3_PREFIX = "datasets/" "wire_detection/" "source/images"
 
 MAX_WORKERS = 32
 

@@ -297,3 +297,5 @@ if __name__ == "__main__":
 # 处理玻璃障碍物检测数据集时，发现标注中存在大量重复的多边形标注，尤其是同一类别的标注之间。为了提高数据集的质量和训练效果，需要对这些重复的多边形进行去重处理。
 
 # python json_polygon_nms.py  /data/database/aws_origin_sample/sam3_glassobstacle_train_dataset/filtered_dataset/images
+# # 处理线材检测数据集时，也发现了类似的问题，因此同样需要对线材的多边形标注进行去重处理。
+# python json_polygon_nms.py  /data/database/aws_origin_sample/images/carpet_detection/date_20261201/xanylabel_filtered/wires_filtered

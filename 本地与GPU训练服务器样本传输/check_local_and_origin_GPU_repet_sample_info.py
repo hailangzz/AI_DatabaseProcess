@@ -304,6 +304,10 @@ def compare_local_and_remote(
 
 
 if __name__ == "__main__":
+    hostname = "172.16.50.229"
+    username = "robot-server"
+    password = "black@box"
+
     # 本地路径
     # local_path = "/data/database/coco2017_non_person/images"
     # local_path = "/data/database/AITotal_SegmentDatabase/wireDatabaseSegment/date_20260825/labels/train"
@@ -326,23 +330,24 @@ if __name__ == "__main__":
     # local_path = "/data/database/AITotal_SegmentDatabase/plasticbagDatabaseSegment/date_20260825/labels/train"
     # remote_path = "/data/robot_data/datasets/AITotal_SegmentDatabase/plasticbagDatabaseSegment/labels/train"
 
-    # 液体检测
-    local_path = "/home/chenkejing/database/AITotal_SegmentDatabase/liquidDatabaseSegment/labels/train"
-    remote_path = "/data/robot_data/datasets/AITotal_SegmentDatabase/liquidDatabaseSegment/labels/train"
+    # # 液体检测
+    # local_path = "/home/chenkejing/database/AITotal_SegmentDatabase/liquidDatabaseSegment/labels/train"
+    # remote_path = "/data/robot_data/datasets/AITotal_SegmentDatabase/liquidDatabaseSegment/labels/train"
 
-    # 线材检测
+    # # 线材检测
     # local_path = "/data/database/AITotal_SegmentDatabase/wireDatabaseSegment/date_20260825/labels/train"
     # remote_path = "/data/robot_data/datasets/AITotal_SegmentDatabase/wireDatabaseSegment/labels/train"
 
-    hostname = "172.16.50.229"
-    username = "robot-server"
-    password = "black@box"
+    # compare_local_and_remote(local_path=local_path, remote_path=remote_path, hostname=hostname, username=username,
+    #                          password=password,
+    #                          file_type="txt",  # image 或 txt
+    #                          )
 
-    compare_local_and_remote(
-        local_path=local_path,
-        remote_path=remote_path,
-        hostname=hostname,
-        username=username,
-        password=password,
-        file_type="txt",  # image 或 txt
-    )
+    # 线材检测
+    local_path = "/data/database/aws_origin_sample/images/carpet_detection/date_20261201/xanylabel_filtered/wires_filtered"
+    remote_path = "/data/robot_data/datasets/AITotal_SegmentDatabase/wireDatabaseSegment/images/train"
+
+    compare_local_and_remote(local_path=local_path, remote_path=remote_path, hostname=hostname, username=username,
+                             password=password,
+                             file_type="image",  # image 或 txt
+                             )
