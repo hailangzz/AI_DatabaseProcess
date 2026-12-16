@@ -985,7 +985,7 @@ def main():
 # ------------------------------------------------------------
 
 TOTAL_IMAGES_INFO = Path(
-    "/data/database/aws_origin_sample/images/"
+    "/data/database/aws_origin_sample/images/carpet_detection/date_20261201/"
     "total_images_path_info.txt"
 )
 
@@ -1010,9 +1010,16 @@ LABEL_OUTPUT_DIR = TOTAL_IMAGES_INFO.parent / "Sam3_auto_labels"
 #
 # ]
 
+# TEXT_PROMPTS = [
+#     "Cables or wires on the ground",
+# ]
+
 TEXT_PROMPTS = [
-    "window with glass",
-    "door with glass",
+    "person",
+    "rug or carpet",
+    "Cables or wires on the ground",
+    "Plastic sheets or plastic bags on the ground",
+    "Liquid stains on the ground"
 ]
 
 prompt_string = "_".join(TEXT_PROMPTS)
@@ -1028,12 +1035,13 @@ INFO_OUTPUT_FILE = TOTAL_IMAGES_INFO.parent / (
 
 TARGET_PROMPTS = {
     # "rug or carpet",
-    # "Cables or wires on the ground",
+    "Cables or wires on the ground",
     # "Plastic sheets or plastic bags on the ground",
     # "Liquid stains on the ground",
     # "person",
-    "window with glass",
-    "door with glass",
+    # "window with glass",
+    # "door with glass",
+
 }
 
 # ============================================================
@@ -1042,7 +1050,7 @@ TARGET_PROMPTS = {
 
 TARGET_DATASET = Path(
     "/data/database/aws_origin_sample/"
-    "sam3_glassobstacle_train_dataset"
+    "sam3_wire_train_dataset"
 )
 
 # ============================================================

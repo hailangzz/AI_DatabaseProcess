@@ -142,7 +142,7 @@ def main():
     #     repo_id=MODEL_REPO,
     #     filename=MODEL_FILENAME
     # )
-    model_path = "/home/chenkejing/PycharmProjects/AI_DatabaseProcess/图像样本分类模型/白天黑夜分类项目/bdd100k-period-yolov8n-cls_daytime_night_model.pt"
+    model_path = "/图像分类模型/白天黑夜分类项目/bdd100k-period-yolov8n-cls_daytime_night_model.pt"
     model = YOLO(model_path)
 
     print(f"模型类别: {model.names}")

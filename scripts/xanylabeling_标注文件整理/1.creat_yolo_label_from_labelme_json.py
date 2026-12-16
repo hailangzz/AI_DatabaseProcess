@@ -391,22 +391,28 @@ def main():
 
 # OUTPUT_DIR = "/data/database/AITotal_Real_Customer_Database/Real_Wire_Customer_Database/date0519/WireSampleFolder"  # 输出目录
 # INPUT_DIR = os.path.join(OUTPUT_DIR, "images")
-OUTPUT_DIR = "/data/database/glassobstacleDetection/baidu_glassobstacle_images_1"  # 输出目录
-INPUT_DIR = os.path.join(OUTPUT_DIR, "images")
+# OUTPUT_DIR = "/data/database/glassobstacleDetection/baidu_glassobstacle_images_1"  # 输出目录
+# INPUT_DIR = os.path.join(OUTPUT_DIR, "images")
+
+# OUTPUT_DIR = "/data/robot_data/period_sampled/wire_detection/date_20261203"  # 输出目录
+# INPUT_DIR = os.path.join(OUTPUT_DIR, "day")
+
+OUTPUT_DIR = "/data/database/aws_origin_sample/images/wire_detection_sam3_hardcases/date_20261201"  # 输出目录
+INPUT_DIR = os.path.join(OUTPUT_DIR, "xanylabel_sam3")
 
 # 类别映射（根据你的实际类别修改）
 CLASS_MAP = {
     # "liquid": 0,
     # "hand":0,
     # "carpet":0,
-    # "wire":0
+    "wire": 0
     # "plastic": 0
     # "person": 0
     # "standbase": 0
-    "glassobstacle": 0,
-    "door with glass": 0,
-    "window with glass": 0,
-    "glass": 0,
+    # "glassobstacle": 0,
+    # "door with glass": 0,
+    # "window with glass": 0,
+    # "glass": 0,
 }
 
 # 轮廓简化容差，单位为原图像素
