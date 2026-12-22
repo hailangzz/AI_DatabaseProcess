@@ -142,7 +142,7 @@ def main():
     #     repo_id=MODEL_REPO,
     #     filename=MODEL_FILENAME
     # )
-    model_path = "/图像分类模型/白天黑夜分类项目/bdd100k-period-yolov8n-cls_daytime_night_model.pt"
+    model_path = "/home/chenkejing/PycharmProjects/AI_DatabaseProcess/图像分类模型/白天黑夜分类项目/bdd100k-period-yolov8n-cls_daytime_night_model.pt"
     model = YOLO(model_path)
 
     print(f"模型类别: {model.names}")
@@ -260,14 +260,30 @@ if __name__ == "__main__":
 
 """
 
-python 1.daytime_night_classify.py \
-    --input /data/database/aws_origin_sample/images/carpet_detection/date_20261201/xanylabel_filtered/wait_Awaiting_manual_reviewwen \
-    --output /data/database/aws_origin_sample/images/carpet_detection/date_20261201/xanylabel_filtered/wait_Awaiting_manual_reviewwen_period_predictions.txt \
+python ./图像分类模型/白天黑夜分类项目/1.daytime_night_classify.py \
+    --input /data/database/aws_origin_sample/sam3_carpet_train_dataset/date_20261201/images \
+    --output /data/database/aws_origin_sample/sam3_carpet_train_dataset/date_20261201/wait_Awaiting_manual_reviewwen_period_predictions.txt \
     --batch 32
     
 python 1.daytime_night_classify.py \
     --input /data/database/aws_origin_sample/images/carpet_detection/date_20261201/xanylabel_filtered/wires_filtered \
     --output /data/database/aws_origin_sample/images/carpet_detection/date_20261201/xanylabel_filtered/wires_filtered_period_predictions.txt \
     --batch 64
+    
+    
+    
+    
+python ./图像分类模型/白天黑夜分类项目/1.daytime_night_classify.py \
+    --input /data/database/aws_origin_sample/images/wire_detection/date_20261216/total_hard_case/carpet_segment/hardcases \
+    --output /data/database/aws_origin_sample/images/wire_detection/date_20261216/total_hard_case/carpet_segment/hardcases/wait_Awaiting_manual_reviewwen_period_predictions.txt \
+    --batch 32    
+    
+    
+ # 地毯检测
+    python ./图像分类模型/白天黑夜分类项目/1.daytime_night_classify.py \
+    --input /data/database/aws_origin_sample/images/wire_detection/date_20261216/total_hard_case/carpet_segment/hardcases \
+    --output /data/database/aws_origin_sample/images/wire_detection/date_20261216/total_hard_case/carpet_segment/hardcases/wait_Awaiting_manual_reviewwen_period_predictions.txt \
+    --batch 32    
+    
     
 """

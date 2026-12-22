@@ -1,13 +1,14 @@
-import os
 from collections import defaultdict
 from pathlib import Path
 
 # ==============================
 # 配置区
 # ==============================
-IMAGE_DIR = "/data/database/LiquadDatabase/TotalLiquidDatabase/images"   # 修改为你的图像目录
-IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
+IMAGE_DIR = "/home/chenkejing/database/HandDetect/hand.v2i.yolov8/train/images"  # 修改为你的图像目录
+# IMAGE_DIR = "/home/chenkejing/database/HandDetect/hand.v2i.yolov8/train/labels"  # 修改为你的图像目录
+IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".bmp", ".webp", ".txt"}
 DRY_RUN = False  # True = 只打印不删除；False = 真正删除
+
 
 # ==============================
 # 主逻辑
@@ -23,7 +24,8 @@ def deduplicate_images(image_dir: str):
         if file.suffix.lower() not in IMAGE_EXTS:
             continue
 
-        prefix = file.name.split(".", 1)[0]  # 第一个 . 之前
+        # prefix = file.name.split(".", 1)[0]  # 第一个 . 之前
+        prefix = file.name.split("-", 1)[0]  # 第一个 . 之前
         size = file.stat().st_size
         groups[prefix].append((file, size))
 
@@ -56,6 +58,7 @@ def deduplicate_images(image_dir: str):
             f.unlink()
 
     print("[DONE] 去重完成")
+
 
 # ==============================
 # 入口

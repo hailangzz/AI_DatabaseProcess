@@ -344,8 +344,9 @@ if __name__ == "__main__":
     #                          )
 
     # 线材检测
-    local_path = "/data/database/aws_origin_sample/images/carpet_detection/date_20261201/xanylabel_filtered/wires_filtered"
+    local_path = "/data/database/AITotal_SegmentDatabase/wireDatabaseSegment/date_20261204/images"
     remote_path = "/data/robot_data/datasets/AITotal_SegmentDatabase/wireDatabaseSegment/images/train"
+    # remote_path = "/home/robot-server/data/AITotal_SegmentDatabase/carpetDatabaseSegment/images/train"
 
     compare_local_and_remote(local_path=local_path, remote_path=remote_path, hostname=hostname, username=username,
                              password=password,

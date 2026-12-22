@@ -4,21 +4,31 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e4f3f5cd-f931-435c-aead-7b0856ad0c40" name="Changes" comment="日常更创新">
-      <change afterPath="$PROJECT_DIR$/AWS_S3数据操作/aws与oss云数据平台操作/随机产生cvat任务task_id.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AWS_S3数据操作/test_s3_connection.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal/random_move_files.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/图像样本分类模型/白天黑夜分类项目/1.daytime_night_classify.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/图像样本分类模型/白天黑夜分类项目/classify_number_info.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/图像样本分类模型/白天黑夜分类项目/random_filter_daytime_night_sample.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/批量替换txt行字符串.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/本地与GPU训练服务器样本传输/check_origin_and_origin_GPU_repet_sample_info.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/本地与GPU训练服务器样本传输/copy_origin_and_origin_GPU_Missing_sample.py" afterDir="false" />
+    <list default="true" id="e4f3f5cd-f931-435c-aead-7b0856ad0c40" name="Changes" comment="日常">
+      <change afterPath="$PROJECT_DIR$/scripts/xanylabeling_标注文件整理/move_sam3_pt_hardcase_multi_sample_to_single_folde.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/图像分类模型/白天黑夜分类项目/move_sam3_pt_hardcase_multi_sample_to_single_folde.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/从训练集中随机抽取指定数量样本集供finetune使用_train_images.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/实用小命令/经典数据集-标注文件处理/convert_freihand_to_yolo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/本地与GPU训练服务器样本传输/push_remote_sample_to_remoter_GPU_training.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/本地与GPU训练服务器样本传输/push_remote_sample_to_remoter_GPU_training_random_rate.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AWS_S3数据操作/下载aws到本地.py" beforeDir="false" afterPath="$PROJECT_DIR$/AWS_S3数据操作/下载aws到本地.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AWS_S3数据操作/设备端数据操作/push_sample_to_aws.py" beforeDir="false" afterPath="$PROJECT_DIR$/AWS_S3数据操作/设备端数据操作/push_sample_to_aws.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal/json_polygon_nms.py" beforeDir="false" afterPath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal/json_polygon_nms.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal/1.sam3_create_training_dataset.py" beforeDir="false" afterPath="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal/1.sam3_create_training_dataset.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/get_carpet_real_videos/get_camare_image.py" beforeDir="false" afterPath="$PROJECT_DIR$/get_carpet_real_videos/get_camare_image.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/segmentationJob/WireObjectSegmentProgram/3.segment_database_augment.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/segmentationJob/WireObjectSegmentProgram/3.segment_database_augment.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/xanylabeling_标注文件整理/1.creat_yolo_label_from_labelme_json.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/xanylabeling_标注文件整理/1.creat_yolo_label_from_labelme_json.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/图像分类模型/白天黑夜分类项目/1.daytime_night_classify.py" beforeDir="false" afterPath="$PROJECT_DIR$/图像分类模型/白天黑夜分类项目/1.daytime_night_classify.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/图像分类模型/白天黑夜分类项目/classify_number_info.py" beforeDir="false" afterPath="$PROJECT_DIR$/图像分类模型/白天黑夜分类项目/2.classify_number_info.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/图像分类模型/白天黑夜分类项目/random_filter_thresth_daytime_night_sample.py" beforeDir="false" afterPath="$PROJECT_DIR$/图像分类模型/白天黑夜分类项目/3.random_filter_thresth_daytime_night_sample.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/实用小命令/拷贝_删除样本图片到指定文件夹/deduplicate_images_by_prefix.py" beforeDir="false" afterPath="$PROJECT_DIR$/实用小命令/拷贝_删除样本图片到指定文件夹/deduplicate_images_by_prefix.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/实用小命令/拷贝_删除样本图片到指定文件夹/move_training_datebase_to_loacl_dest_folder.py" beforeDir="false" afterPath="$PROJECT_DIR$/实用小命令/拷贝_删除样本图片到指定文件夹/move_training_datebase_to_loacl_dest_folder.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/move_training_datebase_to_loacl_dest_folder.py" beforeDir="false" afterPath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/move_training_datebase_to_loacl_dest_folder.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/从训练集中随机抽取指定数量样本集供finetune使用.py" beforeDir="false" afterPath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/从训练集中随机抽取指定数量样本集供finetune使用.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/统一图像_标注文件_删除未对齐图片或标注.py" beforeDir="false" afterPath="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/统一图像_标注文件_删除未对齐图片或标注.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/本地与GPU训练服务器样本传输/check_GPU_servers_is_exist_file.py" beforeDir="false" afterPath="$PROJECT_DIR$/本地与GPU训练服务器样本传输/check_GPU_servers_is_exist_file.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/本地与GPU训练服务器样本传输/check_local_and_origin_GPU_repet_sample_info.py" beforeDir="false" afterPath="$PROJECT_DIR$/本地与GPU训练服务器样本传输/check_local_and_origin_GPU_repet_sample_info.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/本地与GPU训练服务器样本传输/check_origin_and_origin_GPU_repet_sample_info.py" beforeDir="false" afterPath="$PROJECT_DIR$/本地与GPU训练服务器样本传输/check_origin_and_origin_GPU_repet_sample_info.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/本地与GPU训练服务器样本传输/delete_remote_same_files.py" beforeDir="false" afterPath="$PROJECT_DIR$/本地与GPU训练服务器样本传输/delete_remote_same_files.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/本地与GPU训练服务器样本传输/push_local_sample_to_GPU_training.py" beforeDir="false" afterPath="$PROJECT_DIR$/本地与GPU训练服务器样本传输/push_local_sample_to_GPU_training.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -82,6 +92,7 @@
     "Python.0. deduplicate_images_by_prefix.executor": "Run",
     "Python.1.creat_yolo_label_from_labelme_json.executor": "Run",
     "Python.1.cut_mark_target_images_save.executor": "Run",
+    "Python.1.daytime_night_classify.executor": "Run",
     "Python.1.download_extract_complit_aws_cvat_Annotation_file_to_local.executor": "Run",
     "Python.1.read_coco_label_info (1).executor": "Run",
     "Python.1.read_coco_label_info.executor": "Run",
@@ -95,6 +106,7 @@
     "Python.2.check_single_image_lable.executor": "Run",
     "Python.2.check_target_piexl_tread_samples (1).executor": "Run",
     "Python.2.check_target_piexl_tread_samples.executor": "Run",
+    "Python.2.classify_number_info.executor": "Run",
     "Python.2.delete_unuseful_samples_images.executor": "Run",
     "Python.2.extract_hard_case_info.executor": "Run",
     "Python.2.extract_hard_case_with_augment.executor": "Run",
@@ -108,6 +120,7 @@
     "Python.3.augment_random_background_sample_images.executor": "Run",
     "Python.3.copy_train_database_to_project_databse (1).executor": "Run",
     "Python.3.copy_train_database_to_project_databse.executor": "Run",
+    "Python.3.random_filter_thresth_daytime_night_sample.executor": "Run",
     "Python.3.segment_database_augment (1).executor": "Run",
     "Python.3.segment_database_augment-ok.executor": "Run",
     "Python.3.segment_database_augment.executor": "Run",
@@ -156,6 +169,7 @@
     "Python.classify_number_info.executor": "Run",
     "Python.coco2017样本集整理程序.executor": "Run",
     "Python.combin_more_images.executor": "Run",
+    "Python.convert_freihand_to_yolo.executor": "Run",
     "Python.convert_jrdb_to_yolo.executor": "Run",
     "Python.copy_GPU_database_to_public_share_server.executor": "Run",
     "Python.copy_database_to_public_share_server.executor": "Run",
@@ -205,6 +219,8 @@
     "Python.model.executor": "Run",
     "Python.model_result_compare.executor": "Run",
     "Python.move_file_direct_to_dest_direct.executor": "Run",
+    "Python.move_sam3_pt_hardcase_multi_sample_to_single_folde.executor": "Run",
+    "Python.move_training_datebase_to_loacl_dest_folder.executor": "Run",
     "Python.oss_create_bucket.executor": "Run",
     "Python.oss_to_s3.executor": "Run",
     "Python.plot_images.executor": "Run",
@@ -212,6 +228,7 @@
     "Python.push_local_sample_to_GPU_training.executor": "Run",
     "Python.python_convex_hull.executor": "Run",
     "Python.random_filter_daytime_night_sample.executor": "Run",
+    "Python.random_filter_thresth_daytime_night_sample.executor": "Run",
     "Python.random_move_files.executor": "Run",
     "Python.read_all_database_labels_classid_info.executor": "Run",
     "Python.read_coco_label_info.executor": "Run",
@@ -225,6 +242,7 @@
     "Python.rknn_板端性能验证MQTT后端服务.executor": "Run",
     "Python.rknn_板端性能验证MQTT客户端.executor": "Run",
     "Python.roboflow_download_e_waste_train_database.executor": "Run",
+    "Python.s3_download_with_date_skip.executor": "Run",
     "Python.sam3_create_training_dataset.executor": "Run",
     "Python.sam_anota_1.executor": "Run",
     "Python.save_Rostopics_detect_images.executor": "Run",
@@ -240,7 +258,9 @@
     "Python.yolov8_seg_to_det_augment_hand.executor": "Run",
     "Python.上传数据到aws.executor": "Run",
     "Python.下载aws到本地.executor": "Run",
+    "Python.下载oss到本地.executor": "Run",
     "Python.从训练集中随机抽取指定数量样本集供finetune使用.executor": "Run",
+    "Python.从训练集中随机抽取指定数量样本集供finetune使用_train_images.executor": "Run",
     "Python.删除指定目录下特定文件名文件.executor": "Run",
     "Python.删除标签文件中特定标注记录.executor": "Run",
     "Python.增强.executor": "Run",
@@ -262,18 +282,18 @@
     "Python.随机拷贝指定数量的图像到指定目录.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "main",
-    "last_opened_file_path": "/home/chenkejing/PycharmProjects/AI_DatabaseProcess/图像样本分类模型/白天黑夜分类项目",
+    "last_opened_file_path": "/home/chenkejing/PycharmProjects/AI_DatabaseProcess/实用小命令/样本_标注数据集整理",
     "settings.editor.selected.configurable": "preferences.pluginManager",
     "two.files.diff.last.used.file": "/home/chenkejing/PycharmProjects/AI_DatabaseProcess/DatabaseAnalysis/Fast_target_image_detection_effect.py"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
-      <recent name="$PROJECT_DIR$/图像样本分类模型/白天黑夜分类项目" />
+      <recent name="$PROJECT_DIR$/实用小命令/样本_标注数据集整理" />
+      <recent name="$PROJECT_DIR$/图像分类模型/白天黑夜分类项目" />
+      <recent name="$PROJECT_DIR$/AWS_S3数据操作" />
       <recent name="$PROJECT_DIR$/AWS_S3数据操作/设备端数据操作" />
-      <recent name="$PROJECT_DIR$/scripts/segmentationJob" />
-      <recent name="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal" />
-      <recent name="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset" />
+      <recent name="$PROJECT_DIR$/图像样本分类模型/白天黑夜分类项目" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal" />
@@ -283,8 +303,8 @@
       <recent name="$PROJECT_DIR$/实用小命令/本地与GPU训练服务器样本传输/GPU服务器上快速上传_下载数据至数据共享服务空间_" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.random_filter_daytime_night_sample">
-    <configuration name="1.daytime_night_classify" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Python.move_training_datebase_to_loacl_dest_folder">
+    <configuration name="AnnotationBoxAnalysis_detect_and_mark" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="AI_DatabaseProcess" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -293,11 +313,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/图像样本分类模型/白天黑夜分类项目" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/DatabaseAnalysis" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/图像样本分类模型/白天黑夜分类项目/1.daytime_night_classify.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/DatabaseAnalysis/AnnotationBoxAnalysis_detect_and_mark.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -306,7 +326,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="check_local_and_origin_GPU_repet_sample_info" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="deduplicate_images_by_prefix" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="AI_DatabaseProcess" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -315,11 +335,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/本地与GPU训练服务器样本传输" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/实用小命令/拷贝_删除样本图片到指定文件夹" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/本地与GPU训练服务器样本传输/check_local_and_origin_GPU_repet_sample_info.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/实用小命令/拷贝_删除样本图片到指定文件夹/deduplicate_images_by_prefix.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -328,7 +348,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="classify_number_info" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="从训练集中随机抽取指定数量样本集供finetune使用" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="AI_DatabaseProcess" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -337,11 +357,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/图像样本分类模型/白天黑夜分类项目" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/实用小命令/样本_标注数据集整理" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/图像样本分类模型/白天黑夜分类项目/classify_number_info.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/从训练集中随机抽取指定数量样本集供finetune使用.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -350,7 +370,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="random_filter_daytime_night_sample" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="从训练集中随机抽取指定数量样本集供finetune使用_train_images" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="AI_DatabaseProcess" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -359,11 +379,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/图像样本分类模型/白天黑夜分类项目" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/实用小命令/样本_标注数据集整理" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/图像样本分类模型/白天黑夜分类项目/random_filter_daytime_night_sample.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/实用小命令/样本_标注数据集整理/从训练集中随机抽取指定数量样本集供finetune使用_train_images.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -372,7 +392,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="random_move_files" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="move_training_datebase_to_loacl_dest_folder" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="AI_DatabaseProcess" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -381,11 +401,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/实用小命令/拷贝_删除样本图片到指定文件夹" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Sam3_local_infer_labels_create_training_dataset/real_image_deal/random_move_files.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/实用小命令/拷贝_删除样本图片到指定文件夹/move_training_datebase_to_loacl_dest_folder.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -396,11 +416,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.random_filter_daytime_night_sample" />
-        <item itemvalue="Python.classify_number_info" />
-        <item itemvalue="Python.1.daytime_night_classify" />
-        <item itemvalue="Python.random_move_files" />
-        <item itemvalue="Python.check_local_and_origin_GPU_repet_sample_info" />
+        <item itemvalue="Python.move_training_datebase_to_loacl_dest_folder" />
+        <item itemvalue="Python.AnnotationBoxAnalysis_detect_and_mark" />
+        <item itemvalue="Python.从训练集中随机抽取指定数量样本集供finetune使用_train_images" />
+        <item itemvalue="Python.deduplicate_images_by_prefix" />
+        <item itemvalue="Python.从训练集中随机抽取指定数量样本集供finetune使用" />
       </list>
     </recent_temporary>
   </component>
@@ -419,38 +439,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1763019682367</updated>
-    </task>
-    <task id="LOCAL-00077" summary="日常提交">
-      <option name="closed" value="true" />
-      <created>1782980365337</created>
-      <option name="number" value="00077" />
-      <option name="presentableId" value="LOCAL-00077" />
-      <option name="project" value="LOCAL" />
-      <updated>1782980365338</updated>
-    </task>
-    <task id="LOCAL-00078" summary="日常提交">
-      <option name="closed" value="true" />
-      <created>1783396970119</created>
-      <option name="number" value="00078" />
-      <option name="presentableId" value="LOCAL-00078" />
-      <option name="project" value="LOCAL" />
-      <updated>1783396970119</updated>
-    </task>
-    <task id="LOCAL-00079" summary="跨数据集混合训练！！">
-      <option name="closed" value="true" />
-      <created>1783397071250</created>
-      <option name="number" value="00079" />
-      <option name="presentableId" value="LOCAL-00079" />
-      <option name="project" value="LOCAL" />
-      <updated>1783397071251</updated>
-    </task>
-    <task id="LOCAL-00080" summary="跨数据集混合训练！！">
-      <option name="closed" value="true" />
-      <created>1783397116427</created>
-      <option name="number" value="00080" />
-      <option name="presentableId" value="LOCAL-00080" />
-      <option name="project" value="LOCAL" />
-      <updated>1783397116427</updated>
     </task>
     <task id="LOCAL-00081" summary="跨数据集混合训练！！">
       <option name="closed" value="true" />
@@ -812,7 +800,39 @@
       <option name="project" value="LOCAL" />
       <updated>1795608261537</updated>
     </task>
-    <option name="localTasksCounter" value="126" />
+    <task id="LOCAL-00126" summary="新增：图像白天黑夜分类项目。">
+      <option name="closed" value="true" />
+      <created>1796269456048</created>
+      <option name="number" value="00126" />
+      <option name="presentableId" value="LOCAL-00126" />
+      <option name="project" value="LOCAL" />
+      <updated>1796269456048</updated>
+    </task>
+    <task id="LOCAL-00127" summary="修改图像分类项目，目录名称">
+      <option name="closed" value="true" />
+      <created>1797408527192</created>
+      <option name="number" value="00127" />
+      <option name="presentableId" value="LOCAL-00127" />
+      <option name="project" value="LOCAL" />
+      <updated>1797408527192</updated>
+    </task>
+    <task id="LOCAL-00128" summary="修改图像分类项目，目录名称">
+      <option name="closed" value="true" />
+      <created>1797408541407</created>
+      <option name="number" value="00128" />
+      <option name="presentableId" value="LOCAL-00128" />
+      <option name="project" value="LOCAL" />
+      <updated>1797408541407</updated>
+    </task>
+    <task id="LOCAL-00129" summary="日常">
+      <option name="closed" value="true" />
+      <created>1797409057126</created>
+      <option name="number" value="00129" />
+      <option name="presentableId" value="LOCAL-00129" />
+      <option name="project" value="LOCAL" />
+      <updated>1797409057126</updated>
+    </task>
+    <option name="localTasksCounter" value="130" />
     <servers />
   </component>
   <component name="Vcs.Log.History.Properties">
@@ -869,8 +889,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="新增标注效果见检查软件中，空格键打开、关闭原图功能" />
-    <MESSAGE value="新增：文件自动重命名程序" />
     <MESSAGE value="新增：新增本地与aws端数据同步功能（涉及多线程加速）" />
     <MESSAGE value="升级GPU样本上传功能，上传同时，给本地也备份" />
     <MESSAGE value="新增自动化下载AWS上cvat标注数据的功能" />
@@ -882,7 +900,6 @@
     <MESSAGE value="删除远程GPU服务器上训练集中，不需要的样本" />
     <MESSAGE value="日常更新" />
     <MESSAGE value="新增：创建hard case 难例训练样本记录文件txt" />
-    <MESSAGE value="日常" />
     <MESSAGE value="新增：cvat上标注文件处理，版本控制功能" />
     <MESSAGE value="新增：数据批次dvc git 管理程序" />
     <MESSAGE value="日常：调整本地与GPU数据传输脚本位置" />
@@ -894,7 +911,10 @@
     <MESSAGE value="日常提交" />
     <MESSAGE value="新增：百度图片爬取程序" />
     <MESSAGE value="日常更创新" />
-    <option name="LAST_COMMIT_MESSAGE" value="日常更创新" />
+    <MESSAGE value="新增：图像白天黑夜分类项目。" />
+    <MESSAGE value="修改图像分类项目，目录名称" />
+    <MESSAGE value="日常" />
+    <option name="LAST_COMMIT_MESSAGE" value="日常" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

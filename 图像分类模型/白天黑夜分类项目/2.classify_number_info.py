@@ -168,6 +168,6 @@ def analyze_period_predictions(
 
 if __name__ == "__main__":
     analyze_period_predictions(
-        input_txt="/data/database/aws_origin_sample/images/carpet_detection/date_20261201/xanylabel_filtered/wires_filtered_period_predictions.txt",
-        output_txt="/data/database/aws_origin_sample/images/carpet_detection/date_20261201/xanylabel_filtered/period_statistics.txt",
+        input_txt="/data/database/aws_origin_sample/images/wire_detection/date_20261216/total_hard_case/carpet_segment/hardcases/wait_Awaiting_manual_reviewwen_period_predictions.txt",
+        output_txt="/data/database/aws_origin_sample/images/wire_detection/date_20261216/total_hard_case/carpet_segment/hardcases/period_statistics.txt",
     )

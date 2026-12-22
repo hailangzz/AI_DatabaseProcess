@@ -246,23 +246,31 @@ if __name__ == "__main__":
     # ==============================
 
     src_images_dir = (
-        "/data/robot_data/period_sampled/wire_detection/date_20261203/day"
+        "/data/robot_data/period_sampled/carpet_detection_date20261216/merged_sample_dataset"
     )
 
     src_labels_dir = (
-        "/data/robot_data/period_sampled/wire_detection/date_20261203/yolov8_labels/seg"
+        "/data/robot_data/period_sampled/carpet_detection_date20261216/yolov8_labels/seg"
     )
+
+    # src_images_dir = (
+    #     "/data/database/aws_origin_sample/images/wire_detection/date_20261204/total_hard_case/wire_segment/segment_database_augmentor_20261216_batch2/images"
+    # )
+    #
+    # src_labels_dir = (
+    #     "/data/database/aws_origin_sample/images/wire_detection/date_20261204/total_hard_case/wire_segment/segment_database_augmentor_20261216_batch2/labels"
+    # )
 
     # ==============================
     # 目标数据集目录
     # ==============================
 
     dst_images_dir = (
-        "/data/database/AITotal_SegmentDatabase/wireDatabaseSegment/date_20261204/images/train"
+        "/data/database/AITotal_SegmentDatabase/carpetDatabaseSegment/date_20261216/images/train"
     )
 
     dst_labels_dir = (
-        "/data/database/AITotal_SegmentDatabase/wireDatabaseSegment/date_20261204/labels/train"
+        "/data/database/AITotal_SegmentDatabase/carpetDatabaseSegment/date_20261216/labels/train"
     )
 
     # ==============================

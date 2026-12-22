@@ -301,7 +301,7 @@ if __name__ == "__main__":
 
     remote_path_a = (
         "/data/robot_data/datasets/AITotal_SegmentDatabase/"
-        "wireDatabaseSegment//"
+        "carpetDatabaseSegment//"
         "labels/train"
     )
 
@@ -311,7 +311,7 @@ if __name__ == "__main__":
 
     remote_path_b = (
         "/home/robot-server/data/AITotal_SegmentDatabase/"
-        "wireDatabaseSegment//"
+        "carpetDatabaseSegment//"
         "labels/train"
     )
 
@@ -333,40 +333,40 @@ if __name__ == "__main__":
         file_type=file_type,
     )
 
-    # --------------------------------------------------------
-    # 远程目录 A
-    # --------------------------------------------------------
-
-    remote_path_a = (
-        "/data/robot_data/datasets/AITotal_SegmentDatabase/"
-        "wireDatabaseSegment//"
-        "images/train"
-    )
-
-    # --------------------------------------------------------
-    # 远程目录 B
-    # --------------------------------------------------------
-
-    remote_path_b = (
-        "/home/robot-server/data/AITotal_SegmentDatabase/"
-        "wireDatabaseSegment//"
-        "images/train"
-    )
-
-    # --------------------------------------------------------
-    # 文件类型
-    # --------------------------------------------------------
-
-    file_type = "image"
-
-    # image 或 txt
-    # --------------------------------------------------------
-
-    result = compare_remote_directories(
-        remote_path_a=remote_path_a,
-        remote_path_b=remote_path_b,
-        hostname=hostname,
-        username=username,
-        password=password,
-        file_type=file_type,
-    )
+    # # --------------------------------------------------------
+    # # 远程目录 A
+    # # --------------------------------------------------------
+    #
+    # remote_path_a = (
+    #     "/data/robot_data/datasets/AITotal_SegmentDatabase/"
+    #     "carpetDatabaseSegment//"
+    #     "images/train"
+    # )
+    #
+    # # --------------------------------------------------------
+    # # 远程目录 B
+    # # --------------------------------------------------------
+    #
+    # remote_path_b = (
+    #     "/home/robot-server/data/AITotal_SegmentDatabase/"
+    #     "carpetDatabaseSegment//"
+    #     "images/train"
+    # )
+    #
+    # # --------------------------------------------------------
+    # # 文件类型
+    # # --------------------------------------------------------
+    #
+    # file_type = "image"
+    #
+    # # image 或 txt
+    # # --------------------------------------------------------
+    #
+    # result = compare_remote_directories(
+    #     remote_path_a=remote_path_a,
+    #     remote_path_b=remote_path_b,
+    #     hostname=hostname,
+    #     username=username,
+    #     password=password,
+    #     file_type=file_type,
+    # )

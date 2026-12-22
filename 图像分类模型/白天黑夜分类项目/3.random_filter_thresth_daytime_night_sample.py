@@ -10,18 +10,18 @@ from pathlib import Path
 # ============================================================
 
 SOURCE_IMAGE_DIR = Path(
-    "/data/database/aws_origin_sample/images/carpet_detection/date_20261201/xanylabel_filtered/wires_filtered"
+    "/data/database/aws_origin_sample/images/wire_detection/date_20261216/total_hard_case/carpet_segment/hardcases"
 )
 
 CLASSIFICATION_TXT = Path(
-    "/data/database/aws_origin_sample/images/carpet_detection/date_20261201/xanylabel_filtered/wires_filtered_period_predictions.txt"
+    "/data/database/aws_origin_sample/images/wire_detection/date_20261216/total_hard_case/carpet_segment/hardcases/wait_Awaiting_manual_reviewwen_period_predictions.txt"
 )
 
-OUTPUT_DIR = Path("/data/robot_data/period_sampled")
+OUTPUT_DIR = Path("/data/robot_data/period_sampled/carpet_detection_date20261216")
 
 SAMPLE_COUNTS = {
-    "day": 4500,
-    "night": 1300,
+    "day": 6000,
+    "night": 250,
 }
 
 # day 低置信度优先抽样阈值

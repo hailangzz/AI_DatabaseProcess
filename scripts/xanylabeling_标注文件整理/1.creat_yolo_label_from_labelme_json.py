@@ -397,15 +397,20 @@ def main():
 # OUTPUT_DIR = "/data/robot_data/period_sampled/wire_detection/date_20261203"  # 输出目录
 # INPUT_DIR = os.path.join(OUTPUT_DIR, "day")
 
-OUTPUT_DIR = "/data/database/aws_origin_sample/images/wire_detection_sam3_hardcases/date_20261201"  # 输出目录
-INPUT_DIR = os.path.join(OUTPUT_DIR, "xanylabel_sam3")
+# OUTPUT_DIR = "/data/database/aws_origin_sample/images/wire_detection_sam3_hardcases/date_20261201"  # 输出目录
+# INPUT_DIR = os.path.join(OUTPUT_DIR, "xanylabel_sam3")
+
+OUTPUT_DIR = "/data/robot_data/period_sampled/carpet_detection_date20261216"  # 输出目录
+INPUT_DIR = os.path.join(OUTPUT_DIR, "merged_sample_dataset")
 
 # 类别映射（根据你的实际类别修改）
 CLASS_MAP = {
     # "liquid": 0,
     # "hand":0,
-    # "carpet":0,
-    "wire": 0
+    "carpet": 0,
+    "pt_carpet": 0,
+    # "wire": 0,
+    # "pt_wire": 0,
     # "plastic": 0
     # "person": 0
     # "standbase": 0

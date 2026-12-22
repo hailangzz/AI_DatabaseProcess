@@ -46,7 +46,10 @@ def clean_yolo_dataset(image_dir, label_dir, image_exts={".jpg", ".png", ".jpeg"
 
 
 if __name__ == "__main__":
-    image_dir = "/data/database/AITotal_SegmentDatabase/standbaseDatabaseSegment/date_20261030/images"
-    label_dir = "/data/database/AITotal_SegmentDatabase/standbaseDatabaseSegment/date_20261030/labels"
+    # image_dir = "/data/database/AITotal_SegmentDatabase/standbaseDatabaseSegment/date_20261030/images"
+    # label_dir = "/data/database/AITotal_SegmentDatabase/standbaseDatabaseSegment/date_20261030/labels"
+
+    image_dir = "/data/database/AITotal_SegmentDatabase/carpetDatabaseSegment/date_20261216/images/train"
+    label_dir = "/data/database/AITotal_SegmentDatabase/carpetDatabaseSegment/date_20261216/labels/train"
 
     clean_yolo_dataset(image_dir, label_dir)

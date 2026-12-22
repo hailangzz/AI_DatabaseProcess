@@ -44,8 +44,8 @@ def sample_dataset(src_root, dst_root, num_samples=None, ratio=None):
     dst_root = Path(dst_root)
 
     # 只采 train（你原来的逻辑）
-    # splits = ["train"]
-    splits = ["val"]
+    splits = ["train"]
+    # splits = ["val"]
 
     for split in splits:
         print(f"\n📂 Processing split: {split}")
@@ -89,8 +89,8 @@ def sample_dataset(src_root, dst_root, num_samples=None, ratio=None):
 # src_database = "/home/chenkejing/database/AITotal_SegmentDatabase/wireDatabaseSegment"
 # dst_database = "/data/database/AITotal_SegmentDatabase/finetune_random_sample_datebase/random_wire_database"
 
-src_database = "/data/database/jrdb_yolo"
-dst_database = "/data/database/jrdb_yolo_random_val"
+src_database = "/home/chenkejing/database/HandDetect/EgoHandsPublic.v9-generic-fast2.yolov8"
+dst_database = "/home/chenkejing/database/HandDetect/EgoHandsPublic.v9-generic-fast2.yolov8_yolo_random_sample"
 
 number_default = 1000
 

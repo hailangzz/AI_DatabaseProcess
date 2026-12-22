@@ -1034,8 +1034,8 @@ INFO_OUTPUT_FILE = TOTAL_IMAGES_INFO.parent / (
 # ============================================================
 
 TARGET_PROMPTS = {
-    # "rug or carpet",
-    "Cables or wires on the ground",
+    "rug or carpet",
+    # "Cables or wires on the ground",
     # "Plastic sheets or plastic bags on the ground",
     # "Liquid stains on the ground",
     # "person",
@@ -1050,7 +1050,7 @@ TARGET_PROMPTS = {
 
 TARGET_DATASET = Path(
     "/data/database/aws_origin_sample/"
-    "sam3_wire_train_dataset"
+    "sam3_carpet_train_dataset/date_20261201"
 )
 
 # ============================================================

@@ -1,4 +1,8 @@
 """
+# 检查设备包含摄像头数量
+robot@robot:~$
+    ls -l /dev/video*
+
 # 检查摄像头占用
     lsof /dev/video0
 # 关停占用进程

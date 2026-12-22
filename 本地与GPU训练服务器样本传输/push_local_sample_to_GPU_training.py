@@ -565,31 +565,31 @@ if __name__ == "__main__":
     #     "labels/train"
     # )
 
-    # # --------------------------------------------------------
-    # # carpet detection dataset
-    # # --------------------------------------------------------
-    #
-    # local_images_path = (
-    #     "/data/database/AITotal_SegmentDatabase/glassobstacleDatabaseSegment/date_20261120/images/train"
-    # )
-    #
-    # local_labels_path = (
-    #     "/data/database/AITotal_SegmentDatabase/glassobstacleDatabaseSegment/date_20261120/labels/train"
-    # )
-    #
-    # remote_images_path = (
-    #     "/home/robot-server/data/"
-    #     "AITotal_SegmentDatabase/"
-    #     "glassobstacleDatabaseSegment//"
-    #     "images/train"
-    # )
-    #
-    # remote_labels_path = (
-    #     "/home/robot-server/data/"
-    #     "AITotal_SegmentDatabase/"
-    #     "glassobstacleDatabaseSegment//"
-    #     "labels/train"
-    # )
+    # --------------------------------------------------------
+    # carpet detection dataset
+    # --------------------------------------------------------
+
+    local_images_path = (
+        "/data/database/AITotal_SegmentDatabase/carpetDatabaseSegment/date_20261216/images/train"
+    )
+
+    local_labels_path = (
+        "/data/database/AITotal_SegmentDatabase/carpetDatabaseSegment/date_20261216/labels/train"
+    )
+
+    remote_images_path = (
+        "/home/robot-server/data/"
+        "AITotal_SegmentDatabase/"
+        "carpetDatabaseSegment//"
+        "images/train"
+    )
+
+    remote_labels_path = (
+        "/home/robot-server/data/"
+        "AITotal_SegmentDatabase/"
+        "carpetDatabaseSegment//"
+        "labels/train"
+    )
 
     # local_images_path = (
     #     "/data/database/AITotal_SegmentDatabase/glassobstacleDatabaseSegment/date_20261120/images/val"
@@ -613,27 +613,27 @@ if __name__ == "__main__":
     #     "labels/val"
     # )
 
-    # --------------------------------------------------------
-    # carpet detection dataset
-    # --------------------------------------------------------
-
-    local_images_path = (
-        "/data/database/AITotal_SegmentDatabase/wireDatabaseSegment/date_20261204/images/train"
-    )
-
-    local_labels_path = (
-        "/data/database/AITotal_SegmentDatabase/wireDatabaseSegment/date_20261204/labels/train"
-    )
-
-    remote_images_path = (
-        "/data/robot_data/datasets/AITotal_SegmentDatabase/wireDatabaseSegment/"
-        "images/train"
-    )
-
-    remote_labels_path = (
-        "/data/robot_data/datasets/AITotal_SegmentDatabase/wireDatabaseSegment/"
-        "labels/train"
-    )
+    # # --------------------------------------------------------
+    # # carpet detection dataset
+    # # --------------------------------------------------------
+    #
+    # local_images_path = (
+    #     "/data/database/AITotal_SegmentDatabase/wireDatabaseSegment/date_20261216/images/train"
+    # )
+    #
+    # local_labels_path = (
+    #     "/data/database/AITotal_SegmentDatabase/wireDatabaseSegment/date_20261216/labels/train"
+    # )
+    #
+    # remote_images_path = (
+    #     "/data/robot_data/datasets/AITotal_SegmentDatabase/carpetDatabaseSegment/"
+    #     "images/train"
+    # )
+    #
+    # remote_labels_path = (
+    #     "/data/robot_data/datasets/AITotal_SegmentDatabase/carpetDatabaseSegment/"
+    #     "labels/train"
+    # )
 
     # --------------------------------------------------------
     # Upload images

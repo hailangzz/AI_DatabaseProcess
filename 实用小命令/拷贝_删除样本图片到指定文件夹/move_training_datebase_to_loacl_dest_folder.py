@@ -241,16 +241,40 @@ def move_yolo_dataset(
 
 
 if __name__ == "__main__":
+    # # ==============================
+    # # 源数据集目录
+    # # ==============================
+    #
+    # src_images_dir = (
+    #     "/data/database/aws_origin_sample/images/wire_detection_sam3_hardcases/date_20261201/segsegment_database_augmentor_20261204_batch2/images"
+    # )
+    #
+    # src_labels_dir = (
+    #     "/data/database/aws_origin_sample/images/wire_detection_sam3_hardcases/date_20261201/segsegment_database_augmentor_20261204_batch2/labels"
+    # )
+    #
+    # # ==============================
+    # # 目标数据集目录
+    # # ==============================
+    #
+    # dst_images_dir = (
+    #     "/data/database/AITotal_SegmentDatabase/wireDatabaseSegment/date_20261204/images/train"
+    # )
+    #
+    # dst_labels_dir = (
+    #     "/data/database/AITotal_SegmentDatabase/wireDatabaseSegment/date_20261204/labels/train"
+    # )
+
     # ==============================
     # 源数据集目录
     # ==============================
 
     src_images_dir = (
-        "/data/database/aws_origin_sample/images/wire_detection_sam3_hardcases/date_20261201/segsegment_database_augmentor_20261204_batch2/images"
+        "/home/chenkejing/database/HandDetect/hand.v2i.yolov8_random_sample/images/train"
     )
 
     src_labels_dir = (
-        "/data/database/aws_origin_sample/images/wire_detection_sam3_hardcases/date_20261201/segsegment_database_augmentor_20261204_batch2/labels"
+        "/home/chenkejing/database/HandDetect/hand.v2i.yolov8_random_sample/labels/train"
     )
 
     # ==============================
@@ -258,11 +282,11 @@ if __name__ == "__main__":
     # ==============================
 
     dst_images_dir = (
-        "/data/database/AITotal_SegmentDatabase/wireDatabaseSegment/date_20261204/images/train"
+        "/data/database/AITotal_ProjectDatabase/handDatabaseProgrem/date_20261222/images/train"
     )
 
     dst_labels_dir = (
-        "/data/database/AITotal_SegmentDatabase/wireDatabaseSegment/date_20261204/labels/train"
+        "/data/database/AITotal_ProjectDatabase/handDatabaseProgrem/date_20261222/labels/train"
     )
 
     # ==============================

@@ -1553,11 +1553,11 @@ if __name__ == "__main__":
         # -----------------------------------------
 
         img_dir=(
-            "/data/database/aws_origin_sample/images/wire_detection_sam3_hardcases/date_20261201/xanylabel_sam3"
+            "/data/database/aws_origin_sample/images/wire_detection/date_20261204/total_hard_case/wire_segment/merged_sample_dataset"
         ),
 
         label_dir=(
-            "/data/database/aws_origin_sample/images/wire_detection_sam3_hardcases/date_20261201/yolov8_labels/seg"
+            "/data/database/aws_origin_sample/images/wire_detection/date_20261204/total_hard_case/wire_segment/yolov8_labels/seg"
         ),
 
         # -----------------------------------------
@@ -1565,11 +1565,11 @@ if __name__ == "__main__":
         # -----------------------------------------
 
         output_dir=(
-            "/data/database/aws_origin_sample/images/wire_detection_sam3_hardcases/date_20261201"
-            "segment_database_augmentor_20261204_batch2"
+            "/data/database/aws_origin_sample/images/wire_detection/date_20261204/total_hard_case/wire_segment/"
+            "segment_database_augmentor_20261216_batch2"
         ),
 
-        batch_name="segment_real_wire_seg_20261204_batch2",
+        batch_name="segment_real_wire_seg_20261216_batch2",
 
         # -----------------------------------------
         # 增强数量
